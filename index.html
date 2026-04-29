@@ -2200,7 +2200,7 @@
 
       const items = [
         { icon: SVG.email,    label: t('contact.email'),    href: `mailto:${d.email}` },
-        { icon: SVG.phone,    label: 'WHATSAPP',            href: 'https://wa.me/5491150100586' },
+        { icon: SVG.phone,    label: 'WHATSAPP',            href: `https://wa.me/${d.phone.replace(/\D/g, '')}` },
         { icon: SVG.linkedin, label: t('contact.linkedin'), href: `https://${d.linkedin}` },
         { icon: SVG.location, label: 'BUENOS AIRES',        href: null },
       ];
